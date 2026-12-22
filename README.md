@@ -197,7 +197,7 @@ The group with a temperature difference below 10 K recorded a 4.35% failure rate
 
 ### 5. Combined Torque and Tool Wear Analysis
 
-The group with torque of 60 Nm and above and tool wear above 150 minutes recorded a **69.35% failure rate**, with 45 failures among 65 machines.
+The group with torque of 60 Nm and above and tool wear above 150 minutes recorded a **69.35% failure rate**, with 43 failures among 62 machines.
 
 This was the highest failure rate identified in the specific combined torque and tool-wear groupings examined.
 
