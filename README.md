@@ -71,7 +71,7 @@ MySQL was used for data validation, exploratory querying, and structured analysi
 - HDF (Heat Dissipation Failure) was the most frequently recorded failure-mode indicator, with 115 occurrences.
 - Machines with torque of 60 Nm and above had a failure rate of **41.84%**.
 - Machines with tool wear above 150 minutes had a failure rate of **6.06%**.
-- The combination of torque of 60 Nm and above and tool wear above 150 minutes showed a **69.35% failure rate**, with 45 failures among 65 machines.
+- The combination of torque of 60 Nm and above and tool wear above 150 minutes showed a **69.35% failure rate**, with 43 failures among 62 machines.
 
 These findings helped identify operating-condition groups that warranted closer examination.
 
